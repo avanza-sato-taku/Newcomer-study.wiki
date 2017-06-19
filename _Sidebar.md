@@ -1,2 +1,2 @@
 * [HOME](https://github.com/avanza-sato-taku/Newcomer-study/wiki)
-* テスト１
+* テスト１(https://github.com/avanza-sato-taku/Newcomer-study/wiki/%E3%83%86%E3%82%B9%E3%83%88%E3%81%9D%E3%81%AE%EF%BC%91%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%81%82)
