@@ -10,7 +10,7 @@
 を参考にGithub設定画面で「Set up using an app」を選択し、6桁のパスワードを入力    
 　※ワンタイムパスワードは時間で変化するため最新のものを使用すよう気をつける必要あり  
 ③Githubアカウント画面で右上アイコンから「Settings」を選択
-「Security」でTwo-factor authenticationのstatusがonであることを確認
-##slackへのアクセス  
+「Security」でTwo-factor authenticationのstatusがonであることを確認  
+## slackへのアクセス  
 ・キーワード検索「slack」を行い、アカウントを作成  
 ・メールアドレスを佐藤さんに送付し、招待を受けログイン  
