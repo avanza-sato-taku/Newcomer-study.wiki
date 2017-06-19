@@ -10,7 +10,7 @@
 2. キーワード「github 二段階認証」にて検索を実施  
 参考サイト(http://qiita.com/katsukii/items/9773e9cfea7d929fcf9c)  
 を参考にGithub設定画面で「Set up using an app」を選択し、6桁のパスワードを入力    
-_※ワンタイムパスワードは時間で変化するため最新のものを使用すよう気をつける必要あり  _
+_※ワンタイムパスワードは時間で変化するため最新のものを使用すよう気をつける必要あり_  
 3. Githubアカウント画面で右上アイコンから「Settings」を選択
 「Security」でTwo-factor authenticationのstatusがonであることを確認  
   
