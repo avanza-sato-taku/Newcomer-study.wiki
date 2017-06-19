@@ -9,7 +9,7 @@
 ※参考サイト(http://dev.classmethod.jp/cloud/aws/winauth/)  
   
 2. キーワード「github 二段階認証」にて検索を実施  
-検索で見つけた参考サイトを参考にGithub設定画面で「Set up using an app」を選択し、　　
+検索で見つけた参考サイトを参考にGithub設定画面で「Set up using an app」を選択し、  
 1で取得した6桁のパスワードを入力しました  
 ※参考サイト(http://qiita.com/katsukii/items/9773e9cfea7d929fcf9c)  
 _※ワンタイムパスワードは時間で変化するため最新のものを使用すよう気をつける必要があります_  
