@@ -1,7 +1,7 @@
 ## githubアカウントの構築
 参考サイト(https://techacademy.jp/magazine/6235)
-を参考にgithubにアカウントを作成　　
-##2段階認証の設定  
+を参考にgithubにアカウントを作成  　　
+## 2段階認証の設定  
 ①キーワード「winauth 使い方」にて検索を実施  
 参考サイト(http://dev.classmethod.jp/cloud/aws/winauth/) 
 を参考にWinAuth-3.5.1をダウンロード、「WinAuth.exe」を実行して端末にインストール  
