@@ -4,7 +4,7 @@
 　　
 ## 2段階認証の設定  
 1. キーワード「winauth 使い方」にて検索を実施  
-参考サイト(http://dev.classmethod.jp/cloud/aws/winauth/) 　
+参考サイト(http://dev.classmethod.jp/cloud/aws/winauth/)　　
 を参考にWinAuth-3.5.1をダウンロード、「WinAuth.exe」を実行して端末にインストール  
 「Authenticator」を選択、6桁のワンタイムパスワードを獲得 
 2. キーワード「github 二段階認証」にて検索を実施  
