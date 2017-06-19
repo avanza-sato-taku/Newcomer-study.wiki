@@ -14,7 +14,8 @@
 _※ワンタイムパスワードは時間で変化するため最新のものを使用すよう気をつける必要あり_  
 3. Githubアカウント画面で右上アイコンから「Settings」を選択した  
 「Security」でTwo-factor authenticationのstatusがonであることを確認した  
-  
+https://cloud.githubusercontent.com/assets/29188699/26768685/9708c452-49e4-11e7-833e-c0df6c3cef8e.png
+
 ## slackへのアクセス  
 1. キーワード検索「slack」にて検索を実施  
 手順に従ってアカウントを作成  
