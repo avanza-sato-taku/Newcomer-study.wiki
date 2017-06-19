@@ -1,5 +1,6 @@
 ## githubアカウントの構築
-参考サイト(https://techacademy.jp/magazine/6235)を参考にgithubにアカウントを作成　　
+参考サイト(https://techacademy.jp/magazine/6235)
+を参考にgithubにアカウントを作成　　
 ##2段階認証の設定  
 ①キーワード「winauth 使い方」にて検索を実施  
 参考サイト(http://dev.classmethod.jp/cloud/aws/winauth/) 
